@@ -1,0 +1,161 @@
+{
+  "database": "tcc_aftab",
+  "collection": "restaurants",
+  "total_documents": 20,
+  "fields": [
+    {
+      "path": "_id",
+      "sql_name": "mongo_id",
+      "types": [
+        "ObjectId"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "address",
+      "sql_name": "address",
+      "types": [
+        "Object"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "address.building",
+      "sql_name": "address_building",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": true
+    },
+    {
+      "path": "address.coord",
+      "sql_name": "address_coord",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": true
+    },
+    {
+      "path": "address.street",
+      "sql_name": "address_street",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": true
+    },
+    {
+      "path": "address.zipcode",
+      "sql_name": "address_zipcode",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": true
+    },
+    {
+      "path": "borough",
+      "sql_name": "borough",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "cuisine",
+      "sql_name": "cuisine",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "grades",
+      "sql_name": "grades",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "grades.date",
+      "sql_name": "grades_date",
+      "types": [
+        "datetime"
+      ],
+      "occurrences": 18,
+      "percent": 90.0,
+      "required": false,
+      "nested": true
+    },
+    {
+      "path": "grades.grade",
+      "sql_name": "grades_grade",
+      "types": [
+        "String"
+      ],
+      "occurrences": 18,
+      "percent": 90.0,
+      "required": false,
+      "nested": true
+    },
+    {
+      "path": "grades.score",
+      "sql_name": "grades_score",
+      "types": [
+        "Int64"
+      ],
+      "occurrences": 18,
+      "percent": 90.0,
+      "required": false,
+      "nested": true
+    },
+    {
+      "path": "name",
+      "sql_name": "name",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "restaurant_id",
+      "sql_name": "restaurant_id",
+      "types": [
+        "String"
+      ],
+      "occurrences": 20,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    }
+  ]
+}

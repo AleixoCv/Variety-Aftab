@@ -1,0 +1,229 @@
+{
+  "database": "tcc_aftab",
+  "collection": "dblp_200_objetos",
+  "total_documents": 200,
+  "fields": [
+    {
+      "path": "_id",
+      "sql_name": "mongo_id",
+      "types": [
+        "ObjectId"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "_key",
+      "sql_name": "key",
+      "types": [
+        "String"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "author",
+      "sql_name": "author",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "booktitle",
+      "sql_name": "booktitle",
+      "types": [
+        "String"
+      ],
+      "occurrences": 62,
+      "percent": 31.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "crossref",
+      "sql_name": "crossref",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 62,
+      "percent": 31.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "ee",
+      "sql_name": "ee",
+      "types": [
+        "Array",
+        "String"
+      ],
+      "occurrences": 128,
+      "percent": 64.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "isbn",
+      "sql_name": "isbn",
+      "types": [
+        "Array",
+        "String"
+      ],
+      "occurrences": 4,
+      "percent": 2.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "journal",
+      "sql_name": "journal",
+      "types": [
+        "String"
+      ],
+      "occurrences": 66,
+      "percent": 33.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "mdate",
+      "sql_name": "mdate",
+      "types": [
+        "String"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "number",
+      "sql_name": "number",
+      "types": [
+        "String"
+      ],
+      "occurrences": 54,
+      "percent": 27.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "pages",
+      "sql_name": "pages",
+      "types": [
+        "String"
+      ],
+      "occurrences": 119,
+      "percent": 59.5,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "publisher",
+      "sql_name": "publisher",
+      "types": [
+        "String"
+      ],
+      "occurrences": 4,
+      "percent": 2.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "publtype",
+      "sql_name": "publtype",
+      "types": [
+        "String"
+      ],
+      "occurrences": 8,
+      "percent": 4.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "school",
+      "sql_name": "school",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 2,
+      "percent": 1.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "series",
+      "sql_name": "series",
+      "types": [
+        "Array"
+      ],
+      "occurrences": 1,
+      "percent": 0.5,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "title",
+      "sql_name": "title",
+      "types": [
+        "String"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "type",
+      "sql_name": "type",
+      "types": [
+        "String"
+      ],
+      "occurrences": 200,
+      "percent": 100.0,
+      "required": true,
+      "nested": false
+    },
+    {
+      "path": "url",
+      "sql_name": "url",
+      "types": [
+        "String"
+      ],
+      "occurrences": 128,
+      "percent": 64.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "volume",
+      "sql_name": "volume",
+      "types": [
+        "String"
+      ],
+      "occurrences": 66,
+      "percent": 33.0,
+      "required": false,
+      "nested": false
+    },
+    {
+      "path": "year",
+      "sql_name": "year",
+      "types": [
+        "String"
+      ],
+      "occurrences": 132,
+      "percent": 66.0,
+      "required": false,
+      "nested": false
+    }
+  ]
+}

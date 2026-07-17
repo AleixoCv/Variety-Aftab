@@ -1,0 +1,22 @@
+﻿+------------------------------------------------------------------+
+| key              | types                | occurrences | percents |
+| ---------------- | -------------------- | ----------- | -------- |
+| _id              | ObjectId             |          20 |    100.0 |
+| address          | Object               |          20 |    100.0 |
+| address.building | String               |          20 |    100.0 |
+| address.coord    | Array                |          20 |    100.0 |
+| address.street   | String               |          20 |    100.0 |
+| address.zipcode  | String               |          20 |    100.0 |
+| borough          | String               |          20 |    100.0 |
+| cuisine          | String               |          20 |    100.0 |
+| grades           | Array                |          20 |    100.0 |
+| name             | String               |          20 |    100.0 |
+| restaurant_id    | String               |          20 |    100.0 |
+| grades.XX.date   | Date                 |          18 |     90.0 |
+| grades.XX.grade  | String               |          18 |     90.0 |
+| grades.XX.score  | Number (18),null (1) |          18 |     90.0 |
++------------------------------------------------------------------+
+
+
+
+
